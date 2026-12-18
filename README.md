@@ -2,6 +2,8 @@
 
 Monophonic 90s West Coast lowrider 808 synthesizer (VST3i & Standalone) in a 20-colour pixel cabinet: PUNCH kick-drop, phase-locked SUB octave, oversampled trunk-rattle DRIVE, 105 Hz WARMTH and legato GLIDE.
 
+<img src="docs/screenshot.png" alt="Trunk Rattle plugin window" width="780">
+
 Free VST3 instrument for Windows by [n-f.pro](https://n-f.pro/tools/trunk-rattle/). Requirements: Windows 10/11 x64 (MSVC static runtime – no VC++ Redistributable required); 64-bit DAW with VST3 instrument support (MIDI input) or Standalone x64 executable; Compiled with C++20 & JUCE 8.0.15 · verified with TrunkRattleTests, TrunkRattleBench & pluginval strictness 10.
 
 ## Download
